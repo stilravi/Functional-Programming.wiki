@@ -18,7 +18,9 @@ Sommige strings uit de dataset hebben hoofdletters en sommige weer niet. Dit kan
 ## Spaties
 In een aantal antwoorden uit de dataset zitten spaties op plekken waar bij andere antwoorden weer geen spaties zitten. Zo heeft iemand "_negentien zevenennegentig_" ingevuld en een andere bijvoorbeeld weer "_negentienzevenennegentig_".
 
-<br /><br />
+<br />
 
 > ## Check-out 26-10-2021
 > Bij de korte checkout heb ik benoemd wat ik deze dag gedaan heb. Hierbij heb ik verteld dat ik mij waarschijnlijk op één vraag wil richten en deze vraag vervolgens gaan gebruiken om op te schonen. Dit zou bijvoorbeeld een vraag kunnen zijn waarbij in de antwoorden meerdere "punten" en "vraagtekens" staan. Deze moeten natuurlijk opgeschoond worden en dit kan ik gaan proberen te doen doormiddel van een functie. Dit ga ik proberen morgen te doen.
+
+<br />
