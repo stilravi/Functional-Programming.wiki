@@ -13,6 +13,7 @@ Ook staan er bij veel antwoorden "punten" aan het eind. Het is logisch dat mense
 
 ## Hoofdletters
 Sommige strings uit de dataset hebben hoofdletters en sommige weer niet. Dit kan misschien problemen veroorzaken.
+<br />
 
 ## Spaties
 In een aantal antwoorden uit de dataset zitten spaties op plekken waar bij andere antwoorden weer geen spaties zitten. Zo heeft iemand "_negentien zevenennegentig_" ingevuld en een andere bijvoorbeeld weer "_negentienzevenennegentig_".
