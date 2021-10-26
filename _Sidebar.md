@@ -1,4 +1,4 @@
 # Week 1
-* [[Dataset opschonen]]
+* [[Dataset opschonen - Voorbereiding]]
 
 # Week 2
