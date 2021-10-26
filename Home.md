@@ -1,3 +1,3 @@
 # Functional Programming Documentatie 
 
-EWA was goeie dag
+Vandaag (26-10-2021) ben ik bezig geweest 
