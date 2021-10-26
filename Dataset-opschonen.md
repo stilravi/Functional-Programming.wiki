@@ -13,6 +13,7 @@ Sommige strings uit de dataset hebben hoofdletters en sommige weer niet. Dit kan
 ## Spaties
 In een aantal antwoorden uit de dataset zitten spaties op plekken waar bij andere antwoorden weer geen spaties zitten. Zo heeft iemand "_negentien zevenennegentig_" ingevuld en een andere bijvoorbeeld weer "_negentienzevenennegentig_".
 
+<br /><br />
 
 > ## Check-out 26-10-2021
 > Bij de korte checkout heb ik benoemd wat ik deze dag gedaan heb. 
