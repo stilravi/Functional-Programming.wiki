@@ -1,5 +1,9 @@
+<br />
+
 # Wat moet er gebeuren met de Dataset?
 Uit de enquete is een Dataset gekomen die opgeschoond moet worden. Ik ben vervolgens eerst gaan bepalen wat er allemaal opgeschoond moet worden en wat er fout kan gaan als de huidige data gebruikt wordt. 
+
+<br />
 
 ## Vraagtekens
 In de dataset staan bij sommige antwoorden met vraagtekens. Deze moeten uiteindelijk weggehaald worden wil ik de database goed kunnen gebruiken.
