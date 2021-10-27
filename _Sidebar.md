@@ -1,18 +1,18 @@
-# Concept
+# 📄 Concept
 * [Info over opdracht](https://github.com/stilravi/Functional-Programming/wiki/Info-over-opdracht)
 
-# Research
+# 🔍 Research
 * [Functional Programming]
 * [Fetch]
 
-# Data verzamelen
+# 📉 Data verzamelen
 * [Dataset Enquete]
 * [Wat ]
 
-# Data opschonen
+# 🧹 Data opschonen
 * [Info over opdracht]
 
-# Logboek
+# 📅 Logboek
 * Item 1
 * Item 2
 * Item 3
