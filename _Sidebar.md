@@ -1,5 +1,12 @@
-# Week 1
-* [[Dataset opschonen - Voorbereiding]]
-* [[Dataset opschonen - Functie]]
+#Concept
 
-# Week 2
+#Research
+
+#Data verzamelen
+
+#Data opschonen
+
+#Logboek
+* Item 1
+* Item 2
+* Item 3
