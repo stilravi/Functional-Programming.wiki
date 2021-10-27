@@ -1,5 +1,5 @@
 # Concept
-* [Info over opdracht](Info over opdracht)
+* [Info over opdracht](https://github.com/stilravi/Functional-Programming/wiki/Info-over-opdracht)
 
 # Research
 
