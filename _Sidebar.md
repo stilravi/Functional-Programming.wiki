@@ -1,12 +1,12 @@
-#Concept
+# Concept
 
-#Research
+# Research
 
-#Data verzamelen
+# Data verzamelen
 
-#Data opschonen
+# Data opschonen
 
-#Logboek
+# Logboek
 * Item 1
 * Item 2
 * Item 3
