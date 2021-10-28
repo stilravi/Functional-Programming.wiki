@@ -14,4 +14,4 @@
 * [Functions]
 
 # 📅 Logboek
-* [Dag 1 - 25-10-2021](Logboek)
+* [Logboek](https://github.com/stilravi/Functional-Programming/wiki/Logboek)
