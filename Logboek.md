@@ -1,0 +1,1 @@
+In dit logboek beschrijf ik per dag verschillende onderdelen zoals bijvoorbeeld wat ik die dag gedaan heb, waar ik tegen aan liep, wat me geholpen heeft en wat ik geleerd heb. Dit beschrijf ik kort en bondig zodat dit goed per dag te zien is.
