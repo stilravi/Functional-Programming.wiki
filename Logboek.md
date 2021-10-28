@@ -2,6 +2,6 @@ In dit logboek beschrijf ik per dag verschillende onderdelen zoals bijvoorbeeld 
 
 <br />
 
-Datum | Beschrijving 
---- | --- 
-25-10-2021 | In dit logboek beschrijf ik per dag verschillende onderdelen zoals bijvoorbeeld wat ik die dag gedaan heb, waar ik tegen aan liep, wat me geholpen heeft en wat ik geleerd heb. Dit beschrijf ik kort en bondig zodat dit goed en overzichtelijk per dag te zien is. Dit logboek update ik na elke dag zodat ik niet begin achter te lopen.
+**Datum** | **Beschrijving**
+--- | ---
+25-10-2021 | <p><ul><li>Kick-off van de Tech Track en Functional Programming.</li><li>Ik ben begonnen met onderzoek doen naar Fetch en Fetch uit te gaan proberen in Code. Dit lukte eerst niet helemaal maar na wat hulp van studiegenoten en internet is dit uiteindelijk goed gelukt 🎉.</li><li>Ik heb de enquete ingevuld en gedownload als JSON bestand zodat ik deze kan gaan gebruiken.</li></ul></p>
