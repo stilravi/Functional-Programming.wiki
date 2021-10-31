@@ -11,7 +11,7 @@
 
 # 🧹 Data opschonen
 * [Dataset Fetch]
-* [Functions](https://github.com/stilravi/Functional-Programming/wiki/Functions
+* [Functions](https://github.com/stilravi/Functional-Programming/wiki/Functions)
 
 # 📅 Logboek
 * [Logboek](https://github.com/stilravi/Functional-Programming/wiki/Logboek)
