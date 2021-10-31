@@ -14,4 +14,4 @@
 * [Functions](https://github.com/stilravi/Functional-Programming/wiki/Functions)
 
 # 📅 Logboek
-* [Logboek](https://github.com/stilravi/Functional-Programming/wiki/Logboek)
+* [Logboek](Logboek)
