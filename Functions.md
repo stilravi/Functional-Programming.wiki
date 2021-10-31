@@ -1,6 +1,6 @@
 Wordt nog aangevuld ✏️
 
-```
+```javascript
 fetch("./dataset/dataset.json")
   .then(response => response.json())
   .then(data => {
