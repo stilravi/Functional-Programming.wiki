@@ -1,5 +1,5 @@
 # 📄 Concept
-* [Info over opdracht](https://github.com/stilravi/Functional-Programming/wiki/Info-over-opdracht)
+* [Info over opdracht](Info-over-opdracht)
 
 # 🔍 Research
 * [Functional Programming]
@@ -11,7 +11,7 @@
 
 # 🧹 Data opschonen
 * [Dataset Fetch]
-* [Functions](https://github.com/stilravi/Functional-Programming/wiki/Functions)
+* [Functions](Functions)
 
 # 📅 Logboek
 * [Logboek](Logboek)
