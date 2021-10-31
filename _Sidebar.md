@@ -6,7 +6,7 @@
 * [Fetch]
 
 # 📉 Data verzamelen
-* [Dataset Enquete]
+* [Dataset Enquete](Data-Enquete)
 * [Data analyse](Data-analyse)
 
 # 🧹 Data opschonen
