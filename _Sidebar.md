@@ -15,7 +15,7 @@
 * [Functions](Functions)
 ## Punk API
 * [Dataset Fetch](Dataset-Fetch2)
-* [Functions](Functions2)
+* [Functions](Functions---API)
 
 # 📅 Logboek
 * [Logboek](Logboek)
