@@ -1,3 +1,4 @@
+```javascript
 function fetchData() {
     fetch('https://api.punkapi.com/v2/beers')
         .then(response => response.json())
@@ -23,3 +24,4 @@ function showResults(data) {
 }
 
 fetchData()
+```
