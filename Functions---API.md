@@ -25,3 +25,5 @@ function showResults(data) {
 
 fetchData()
 ```
+
+difference between function expression and declaration
