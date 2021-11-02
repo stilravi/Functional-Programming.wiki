@@ -10,8 +10,10 @@
 * [Data analyse](Data-analyse)
 
 # 🧹 Data opschonen
+## Enquete Dataset
 * [Dataset Fetch](Dataset-Fetch)
 * [Functions](Functions)
+## Punk API
 
 # 📅 Logboek
 * [Logboek](Logboek)
