@@ -12,4 +12,4 @@ fetch("./dataset/dataset.json")
   });
 ```
 
-Hierbij geef ik aan dat de Dataset te vinden is op deze locatie: ```./dataset/dataset.json```
+Hierbij geef ik aan dat de Dataset te vinden is op deze locatie: ```./dataset/dataset.json```. Vervolgens geef ik met ```.then``` de volgende stap uit. Fetch werkt namelijk Asynchroon wat betekend dat de volgende stap pas uitgevoerd wordt als de stap daarvoor klaar is. Met de ```.then``` geef ik de volgende stap aan daar geef ik aan met ```response.json()``` dat het om JSON data gaat.
