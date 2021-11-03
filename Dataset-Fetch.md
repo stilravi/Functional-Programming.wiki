@@ -1,4 +1,4 @@
-# Eerste versie van de Fetch functie
+## Eerste versie van de Fetch functie
 Na wat onderzoek gedaan te hebben naar Fetch en wat filmpjes te kijken ben ik zelf gaan proberen om de Dataset te koppelen met Fetch. Daarvoor heb ik het volgende stukje code geschreven:
 
 ```javascript
