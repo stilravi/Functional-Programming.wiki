@@ -13,6 +13,6 @@ Sommige strings uit de dataset hebben hoofdletters en sommige weer niet. Dit kan
 ## Spaties
 In een aantal antwoorden uit de dataset zitten spaties op plekken waar bij andere antwoorden weer geen spaties zitten. Zo heeft iemand "_negentien zevenennegentig_" ingevuld en een andere bijvoorbeeld weer "_negentienzevenennegentig_".
 
-<br />
+<br /><br />
 
 Ik ga eerst beginnen met de wat makkelijkere functies omdat ik nog redelijk beginner hierin ben en vanaf daar ga ik kijken wat ik meer kan doen met het opschonen van de Dataset.
