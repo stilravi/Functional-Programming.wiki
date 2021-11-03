@@ -1,4 +1,4 @@
-# 📄 Concept
+# 📄 Algemeen
 * [De opdracht](Info-over-opdracht)
 
 # 🔍 Research
