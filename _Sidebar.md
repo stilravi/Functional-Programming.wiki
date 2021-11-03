@@ -1,5 +1,5 @@
 # 📄 Algemeen
-* [De opdracht](Info-over-opdracht)
+* [De opdracht](De-opdracht)
 * [Rubric](Rubric)
 
 # 🔍 Research
