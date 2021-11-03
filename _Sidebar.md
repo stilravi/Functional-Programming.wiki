@@ -1,5 +1,6 @@
 # 📄 Algemeen
 * [De opdracht](Info-over-opdracht)
+* [Rubric](Rubric)
 
 # 🔍 Research
 * [Functional Programming]
