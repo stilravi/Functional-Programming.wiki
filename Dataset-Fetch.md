@@ -34,3 +34,7 @@ fetch("./dataset/dataset.json") // Fetch het bestand genaam dataset.json
   });
 });
 ```
+
+Zo als hierboven te zien is geef ik het resultaat (result) telkens door aan een volgende functie die dan wordt uitgevoerd. Dit doe ik doormiddel van de parameter ```(result)``` mee te geven. Vervolgens wordt er iets uitgevoerd in de functie en die stuurt het resultaat weer terug. De functies waar het precies om gaat zijn op de [Functions](Functions) pagina te vinden.
+
+Aan het eind log in het opgeschoonde resultaat nog eens in de console. Daarna geef ik aan dat de functie ```printResults(result);``` uitgevoerd kan worden waar het opgeschoonde resultaat dus aan mee gestuurd wordt door de parameter.
