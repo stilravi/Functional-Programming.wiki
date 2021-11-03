@@ -1,7 +1,5 @@
 Uit de enquete is een Dataset gekomen die opgeschoond moet worden. Ik ben vervolgens eerst gaan bepalen wat er allemaal opgeschoond moet worden en wat er fout kan gaan als de huidige data gebruikt wordt. Hierbij heb ik gekeken naar fouten in de dataset die relevant voor mijn kunnen zijn en heb ik dus niet naar de moeilijkere fouten gekeken.
 
-<br />
-
 ## Vraagtekens
 In de dataset staan bij sommige antwoorden met vraagtekens. Deze moeten uiteindelijk weggehaald worden wil ik de database goed kunnen gebruiken.
 
