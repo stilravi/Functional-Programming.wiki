@@ -1,4 +1,5 @@
 ## Fetch functie van de Enquete Dataset
+### Fetch uitproberen
 Na wat onderzoek gedaan te hebben naar Fetch en wat filmpjes te kijken ben ik zelf gaan proberen om de Dataset te koppelen met Fetch. Daarvoor heb ik het volgende stukje code geschreven:
 
 ```javascript
