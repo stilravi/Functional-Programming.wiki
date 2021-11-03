@@ -12,4 +12,4 @@ fetch("./dataset/dataset.json")
   });
 ```
 
-Hierbij geef ik aan 
+Hierbij geef ik aan dat de Dataset te vinden is op deze locatie: ```./dataset/dataset.json```
