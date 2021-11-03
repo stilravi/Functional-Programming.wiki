@@ -16,6 +16,8 @@ Hierbij geef ik aan dat de Dataset te vinden is op deze locatie: ```./dataset/da
 
 Daarna geef ik met de ```.then``` die daarna weer komt aan dat er een forEach loop moet gaan gebeuren waarin vervolgens ook weer iets moet gebeuren. Ik wil namelijk dat van elk object de resultaten van één vraag getoond worden in de console. Dit doe ik doormiddel van een ```let``` aan te maken genaamd result. ```let result = removeQuestionMarks(object['Kaas is ook een zoogdier?']);```. Hierbij geef ik ook aan dat er een functie genaamd removeQuestionMarks moet gaan uit voeren waarbij alleen de antwoorden op de vraag ```['Kaas is ook een zoogdier?']``` worden meegenomen. De resultaten hiervan log ik vervolgens in de console.
 
+### Functions toevoegen
+
 Vervolgens ben ik wat Functions gaan schrijven die de Dataset gaan opschonen. Deze zijn te vinden op de [Functions](Functions) pagina. Deze functies moeten natuurlijk uitgevoerd worden om te kunnen werken. Dit is waarom ik deze ga aanroepen in de forEach loop omdat ik wil dat die functies per antwoord uitgevoerd moeten worden. Dit is de volgende code geworden:
 ```javascript
 fetch("./dataset/dataset.json") // Fetch het bestand genaam dataset.json
