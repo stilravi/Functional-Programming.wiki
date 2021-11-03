@@ -7,17 +7,17 @@
 * [Fetch]
 
 # 📉 Data verzamelen
-## Enquete Data
+### Enquete Data
 * [Dataset Enquete](Data-Enquete)
 * [Data analyse](Data-analyse)
-## API Data
+### API Data
 * [Data analyse](Data-analyse2)
 
 # 🧹 Data opschonen
-## Enquete Dataset
+### Enquete Dataset
 * [Dataset Fetch](Dataset-Fetch)
 * [Functions](Functions)
-## Punk API
+### Punk API
 * [Dataset Fetch](Dataset-Fetch2)
 * [Functions](Functions---API)
 
