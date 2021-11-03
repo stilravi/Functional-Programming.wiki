@@ -1,5 +1,5 @@
 # 📄 Concept
-* [Info over opdracht](Info-over-opdracht)
+* [De opdracht](Info-over-opdracht)
 
 # 🔍 Research
 * [Functional Programming]
