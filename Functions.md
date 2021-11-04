@@ -46,4 +46,6 @@ function removeCapitals(str) {
 }
 ```
 
+<br/>
+
 Met deze functie ```changeToString(data)``` zet ik de data om naar een string. Vervolgens stuur ik het terug met ```return``` waarna de volgende functie kan gaan beginnen. Dit is de functie ```function removeQuestionMarks(str)```. Hiermee haal ik de vraagtekens weg en stuur ik de data ook weer terug. Hetzelfde geldt voor de functie ```removeDots(str)``` en ```removeCapitals(str)```.
