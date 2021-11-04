@@ -1,13 +1,13 @@
 Ik heb een (klein) beetje onderzoek gedaan naar Fetch omdat ik hier nog redelijk nieuw mee ben. Ik ben eerst gaan opzoeken op internet wat Fetch precies is en wat je er mee kunt doen. Al gauw zag ik telkens (ongeveer) het zelfde voorbeeld voorbij komen met de basis structuur van een fetch functie. Dit was grotendeels zo gedaan:
 
-</br>
+<br/>
 
 ```javascript
 fetch('http://example.com/movies.json')
   .then(response => response.json())
   .then(data => console.log(data));
 ```
-</br>
+<br/>
 
 Dit is de meest simpele versie van een Fetch. Uiteindelijk kan het veel complexer en kunnen er meerdere ```.then``` toegevoegd worden. Ook kan er met een ```.catch(error)``` een Error gevangen worden als de Fetch niet goed werkt.
 
@@ -15,7 +15,7 @@ Naast het onderzoek wat ik zelf gedaan heb, hebben wij ook nog een gastcollege g
 
 ## XML HttpRequest
 
-</br>
+<br/>
 
 ```javascript
 import render from './helpers/render.js'
@@ -49,7 +49,7 @@ export default request
 
 ## Promise
 
-</br>
+<br/>
 
 ```javascript
 import render from './helpers/render.js'
@@ -91,11 +91,11 @@ loadData
 export default loadData
 ```
 
-</br>
+<br/>
 
 ## Fetch
 
-</br>
+<br/>
 
 ```javascript
 import render from './helpers/render.js'
@@ -117,7 +117,7 @@ export default fetch(url).then(response => response.json())
 
 ## Async
 
-</br>
+<br/>
 
 ```javascript
 import render from './helpers/render.js'
