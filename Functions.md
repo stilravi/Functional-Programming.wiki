@@ -1,5 +1,7 @@
 Nadat ik de Dataset gekoppeld heb met Fetch ben ik een functie gaan schrijven waarin alle vraagtekens, punten en hoofdletters van de antwoorden worden weggehaald. Ik laat hieronder ook nog even de Fetch code zien zodat er een goed totaal overzicht is te zien. De functie die ik geschreven heeft is onder de Fetch te zien.
 
+<br/>
+
 ```javascript
 fetch("./dataset/dataset.json")
   .then(response => response.json())
@@ -15,6 +17,8 @@ function removeQuestionMarks(data) {
   return stringify.replaceAll('.', '').replaceAll('?', '').toLowerCase();;
 }
 ```
+
+<br/>
 
 In de functie ```removeQuestionMarks(data)``` maak ik eerst een ```let``` genaamd ```stringify```. Vervolgens zorg ik ervoor dat met ```String(data)``` de data die is meegestuurd wordt omgezet naar een string. Dit is namelijk wat ik nodig heb. Vervolgens geef ik aan met ```return stringify.replaceAll('.', '').replaceAll('?', '').toLowerCase();;``` dat er een string terug gestuurd moet worden waarin alle punten, vraagtekens en hoofdletters weggehaald zijn.
 
