@@ -41,14 +41,14 @@ Ik maak een ```const``` aan genaamd ```html``` waarin ik vervolgens de .map func
 
 ```javascript
 const html = data.map(beers => {
-        return `
-        <div>
-            <img src="${beers.image_url}" alt="${beers.name}">
-            <h3>${beers.name}</h3>
-            <p>${beers.tagline}</p>
-        </div>
-        `
-    }).join('')
+    return `
+    <div>
+        <img src="${beers.image_url}" alt="${beers.name}">
+        <h3>${beers.name}</h3>
+        <p>${beers.tagline}</p>
+    </div>
+    `
+}).join('')
 ```
 
 
