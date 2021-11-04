@@ -76,16 +76,20 @@ Hier maken in een ```const``` aan genaamd ```api``` waarin ik de ```apiUrl``` ze
 ```javascript
 export default api
 ```
+
 <br/>
 
 Vervolgens importeer ik de api.js in de fetch.js met de volgende code:
+
 <br/>
+
 ```javascript
 import api from './api.js'
 ```
 <br/>
 
 In de ```fetch.js``` vul ik dus de waarden in die ik bij de ```apiUrl``` en ```apiTopic``` heb aangegeven. Dit doe ik op de volgende manier:
+
 <br/>
 
 ```javascript
@@ -94,7 +98,9 @@ fetch(`${api.apiUrl}/${api.apiTopic}`)
 <br/>
 
 Uiteindelijk wordt deze Url dus ingevuld bij de Fetch: 
+
 <br/>
+
 ```
 https://api.punkapi.com/v2/beers
 ```
