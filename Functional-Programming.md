@@ -7,15 +7,19 @@ Bij Functional Programming zijn de functies eigenlijk "king". Alles wordt dus op
 ```javascript
 Function Pure(a,b)
 {
-	return a+b;
+    return a+b;
 }
 ```
 
 ```javascript
 int z;
 function notPure(){
-	z = z+10;
+    z = z+10;
 }
 ```
 
 [Bron van dit voorbeeld](https://www.guru99.com/functional-programming-tutorial.html)
+
+<br/>
+
+Bij de eerste functie is de functie zogenaamd "pure" geschreven. Dit betekend dat de functie iets terug stuurt naar de plek waar hij wordt opgeroepen en dat dit ook hetzelfde is als wat de functie binnenkrijgt via de parameter. Bij de tweede functie is dit niet het geval en wordt het ook wel ""impure" of "not pure" genoemd
