@@ -49,11 +49,14 @@ const html = data.map(beers => {
     </div>
     `
 }).join('')
+document.querySelector('#app').insertAdjacentHTML('afterbegin', html)
 ```
 
 <br/>
 
 In deze functie geef ik ik aan dat per object uit de API (een biertje) een ```<div>``` aangemaakt moet worden met daarin een ```<img>```,```<h3>``` en een ```<p>```. Hierin komen uiteindelijk het plaatje, de titel en de tagline per biertje te staan. Aan het eind van de .map functie heb ik ```.join('')``` staan. Dit zorgt ervoor dat uiteindelijk het resultaat in een string gezet wordt. Door de ```return``` die ik eerder benoemd heb wordt het resultaat dus uiteindelijk als string teruggestuurd.
+
+Vervolgens geef ik aan met ```javascript document.querySelector('#app').insertAdjacentHTML('afterbegin', html)``` dat de ```html``` (de biertjes dus) worden ingeladen "na het begin (afterbegin)" van een html element met de id ```#app```. Dit doe ik met ```.insertAdjacentHTML```.
 
 
 
