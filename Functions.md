@@ -16,9 +16,9 @@ function removeQuestionMarks(data) {
 }
 ```
 
-In de functie ```removeQuestionMarks(data)``` maak ik eerst een ```let``` genaamd ```stringify```. Vervolgens zorg ik ervoor dat met ```String(data)``` de data die is meegestuurd wordt omgezet naar een string. Dit is namelijk wat ik nodig heb.
+In de functie ```removeQuestionMarks(data)``` maak ik eerst een ```let``` genaamd ```stringify```. Vervolgens zorg ik ervoor dat met ```String(data)``` de data die is meegestuurd wordt omgezet naar een string. Dit is namelijk wat ik nodig heb. Vervolgens geef ik aan met ```return stringify.replaceAll('.', '').replaceAll('?', '').toLowerCase();;``` dat er een string terug gestuurd moet worden waarin alle punten, vraagtekens en hoofdletters weggehaald zijn.
 
-
+Na wat onderzoek en gesproken te hebben met medestudenten kwam ik er achter dat dit niet helemaal de manier was omdat **Functional Programming** juist gaat over elke functie onder brengen in een aparte functie.
 
 
 
