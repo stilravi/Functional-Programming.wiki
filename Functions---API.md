@@ -57,4 +57,3 @@ In deze functie geef ik ik aan dat per object uit de API (een biertje) een ```<d
 
 
 
-difference between function expression and declaration
