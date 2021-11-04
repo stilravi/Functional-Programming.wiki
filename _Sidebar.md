@@ -21,5 +21,8 @@
 * [Fetch API](Fetch-API)
 * [Functions](Functions---API)
 
+# ☑ Peer review
+* [Peer review](Peer-review)
+
 # 📅 Logboek
 * [Logboek](Logboek)
