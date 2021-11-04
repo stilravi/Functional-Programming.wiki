@@ -91,9 +91,10 @@ In de ```fetch.js``` vul ik dus de waarden in die ik bij de ```apiUrl``` en ```a
 ```javascript
 fetch(`${api.apiUrl}/${api.apiTopic}`)
 ```
+<br/>
 
 Uiteindelijk wordt deze Url dus ingevuld bij de Fetch: 
-
+<br/>
 ```
 https://api.punkapi.com/v2/beers
 ```
