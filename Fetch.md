@@ -13,6 +13,7 @@ Dit is de meest simpele versie van een Fetch. Uiteindelijk kan het veel complexe
 Naast het onderzoek wat ik zelf gedaan heb, hebben wij ook nog een gastcollege gehad van Joost Faber over de vier manieren waarop een Dataset of API gekoppeld kan worden. Dit kan op de volgende vier manieren: XML HttpRequest, Promise, Fetch en Async. Per onderdeel heeft Joost een voorbeeld laten zien hoe dit precies gedaan kan worden. Deze voorbeeld heb ik ook even hieronder gezet zodat ik voor mezelf goed een overzicht heb wat ik kan gaan gebruiken voor het koppelen van een Dataset of API.
 
 ## XML HttpRequest
+
 ```javascript
 import render from './helpers/render.js'
 import api from './helpers/api.js'
@@ -44,6 +45,7 @@ export default request
 <br/>
 
 ## Promise
+
 ```javascript
 import render from './helpers/render.js'
 import api from './helpers/api.js'
@@ -87,6 +89,7 @@ export default loadData
 </br>
 
 ## Fetch
+
 ```javascript
 import render from './helpers/render.js'
 import api from './helpers/api.js'
