@@ -105,7 +105,17 @@ Vervolgens exporteer ik deze functie weer en kan ik hem dus uitvoeren in de ```r
 
 ***NOTE:*** De Data uit de API is al bijna helemaal schoon dus heb ik alleen de punten weggehaald aan het eind van een tagline. Bij de Dataset Enquete heb ik wel meerdere opschoon functies gebruikt. Deze zijn te zien op de [Dataset Enquete Functions pagina](https://github.com/stilravi/Functional-Programming/wiki/Functions).
 
+Omdat ik dus gebruik maak van JS Modules staat er in de ```index.js``` maar een klein stukje code die ervoor zorgt dat alle benodigdheden geïmporteerd worden. Dit ziet er als volgt uit:
 
+<br/>
+
+```javascript
+// Import de fetch.js naar index.js
+import fetchData from './modules/fetch.js'
+
+// Voer de fetchData functie uit die uit fetch.js geimporteerd is
+fetchData()
+```
 
 
 
