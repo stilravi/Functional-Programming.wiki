@@ -1,3 +1,4 @@
 # Functional Programming - Wiki 
 
-Vandaag (26-10-2021) ben ik bezig geweest 
+Neem eens een kijkje bij de onderdelen hier rechts in de Sidebar.
+-------->>>>> 
