@@ -18,7 +18,7 @@
 * [Dataset Fetch](Dataset-Fetch)
 * [Functions](Functions)
 ### Punk API
-* [Dataset Fetch](Dataset-Fetch2)
+* [Fetch API](Fetch-API)
 * [Functions](Functions---API)
 
 # 📅 Logboek
