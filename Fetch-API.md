@@ -55,7 +55,9 @@ export default fetchData
 
 Ik ga niet de gehele functie uitleggen omdat ik dit al op de [Fetch pagina](https://github.com/stilravi/Functional-Programming/wiki/Dataset-Fetch) van de Dataset gedaan heb maar ik duik wel even wat dieper in hoe in het Endpoint van de API inlaad met ```fetch(`${api.apiUrl}/${api.apiTopic}`)```.
 
-Ik heb namelijk in een apart bestandje genaamd ```api.js``` alle benodigdheden gezet van de Endpoint van de API. Dit ziet er als volgt uit: ```javascript
+Ik heb namelijk in een apart bestandje genaamd ```api.js``` alle benodigdheden gezet van de Endpoint van de API. Dit ziet er als volgt uit: 
+
+```javascript
 const api = {
     apiUrl: 'https://api.punkapi.com/v2',
     apiTopic: 'beers'
