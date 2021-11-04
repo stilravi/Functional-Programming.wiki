@@ -18,6 +18,8 @@ function fetchData() {
 <br/>
 
 Dit is eigenlijk een beetje op dezelfde manier gedaan hoe ik het eerst ook gedaan heb met de Enquete Dataset. Ik heb alleen natuurlijk nu een Endpoint van een API ingevuld ```https://api.punkapi.com/v2/beers```. Ook heb ik een ```.catch(err)``` toegevoegd om de Error op te vangen en te loggen in de Console als deze er is.
+<br/>
+
 ```javascript
 .catch((err) => {
     console.log(err)
