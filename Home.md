@@ -1,7 +1,6 @@
 # Functional Programming - Wiki 
 
-Neem eens een kijkje bij de onderdelen hier rechts in de Sidebar 🙂
-<br/><br/> -------->
+Dit is de Wiki Documentatie van de afgelopen twee weken van het vak Functional Programming. In deze Wiki beschrijf is alle onderdelen waaraan ik gezeten heb de afgelopen twee weken en licht ik code toe die ik geschreven heb. Ook is er een Logboek te vinden waar ik kort en bondig beschrijf wat ik per dag gedaan heb. Hieronder is een inhoudsopgave te zien van deze Wiki.
 
 # 📄 Algemeen
 * [De opdracht](De-opdracht)
