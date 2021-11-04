@@ -84,5 +84,26 @@ function showResults(data) {
 export default showResults // Exporteer de functie showResults
 ```
 
+<br/>
+
+Met deze code ```javascript let beerTagline = removeDots(beers.tagline)``` maak ik een ```let``` aan die de functie ```removeDots(beers.tagline)``` uitvoert. Deze functie die de punten weghaalt aan het eind van een de "tagline" van een biertje heb ik ook in een aparte module gezet die ik importeer in dit bestand. Deze ziet er als volgt uit:
+
+<br/>
+
+```javascript
+function removeDots(str) {
+    return str.replace(/\.+$/, ""); // Vervang alle punten (aan het eind van een string) en stuur de string (str) terug.
+  // https://stackoverflow.com/questions/20925157/remove-dot-sign-from-the-end-of-the-string
+}
+
+export default removeDots // Exporteer deze functie zodat deze gebruikt kan worden in render.js
+```
+
+<br/>
+
+Vervolgens exporteer ik deze functie weer en kan ik hem dus uitvoeren in de ```render.js```
+
+
+
 
 
