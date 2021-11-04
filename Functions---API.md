@@ -35,7 +35,7 @@ fetchData()
 
 <br/>
 
-Ik maak een ```const``` aan genaamd ```html``` waarin ik vervolgens de .map functie gebruik van JavaScript. Dit ziet er als volgt uit:
+Ik maak een ```const``` aan genaamd ```html``` waarin ik vervolgens de .map functie gebruik van JavaScript. <br/>Dit ziet er als volgt uit:
 
 <br/>
 
