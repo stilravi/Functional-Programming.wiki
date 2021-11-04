@@ -101,7 +101,9 @@ export default removeDots // Exporteer deze functie zodat deze gebruikt kan word
 
 <br/>
 
-Vervolgens exporteer ik deze functie weer en kan ik hem dus uitvoeren in de ```render.js```
+Vervolgens exporteer ik deze functie weer en kan ik hem dus uitvoeren in de ```render.js```.
+
+***NOTE:*** De Data uit de API is al bijna helemaal schoon dus heb ik alleen de punten weggehaald aan het eind van een tagline. Bij de Dataset Enquete heb ik wel meerdere opschoon functies gebruikt. Deze zijn te zien op de [Dataset Enquete Functions pagina](https://github.com/stilravi/Functional-Programming/wiki/Functions).
 
 
 
