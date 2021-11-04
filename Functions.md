@@ -51,6 +51,9 @@ function removeCapitals(str) {
 Met deze functie ```changeToString(data)``` zet ik de data om naar een string. Vervolgens stuur ik het terug met ```return``` waarna de volgende functie kan gaan beginnen. Dit is de functie ```function removeQuestionMarks(str)```. Hiermee haal ik de vraagtekens weg en stuur ik de data ook weer terug. Hetzelfde geldt voor de functie ```removeDots(str)``` en ```removeCapitals(str)```.
 
 Als laatste heb ik nog een functie geschreven die ervoor zorgt dat het uiteindelijke resultaat op het scherm getoond wordt. Dit is de volgende functie:
+
+<br/>
+
 ```javascript
 function printResults(str) {
   const ul = document.getElementById("list"); // Maak een const aan genaamd ul van het element met id "list"
