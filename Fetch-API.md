@@ -78,3 +78,10 @@ export default api
 ```
 <br/>
 
+Vervolgens importeer ik de api.js in de fetch.js met de volgende code:
+<br/>
+```javascript
+import api from './api.js'
+```
+<br/>
+
