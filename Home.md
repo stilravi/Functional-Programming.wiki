@@ -27,6 +27,7 @@ Dit is de Wiki Documentatie van de afgelopen twee weken van het vak Functional P
 
 # ☑ Peer review
 * [Peer review](Peer-review)
+* [Wat zou ik nog meer willen doen?](Wat-zou-ik-nog-meer-willen-doen?)
 
 # 📅 Logboek
 * [Logboek](Logboek)
