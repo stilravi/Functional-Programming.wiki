@@ -1,1 +1,21 @@
-Om Functional Programming te snappen heb ik kort onderzoek gedaan naar wat Functional Programming nou precies is en wat het inhoud
+Om Functional Programming te snappen heb ik kort onderzoek gedaan naar wat Functional Programming nou precies is en wat hoe je het kan toepassen. Ik leg het hieronder uit hoe Functional Programming ongeveer werkt en welke Filmpjes / Artikelen ik gebruikt heb om dit iets beter te snappen.
+
+Bij Functional Programming zijn de functies eigenlijk "king". Alles wordt dus opgedeeld in kleinere functies waar vanuit alles gebeurd. Hierbij ligt de focus ook op het schrijven van zogeheten "Pure Functions". Hieronder een voorbeeld hiervan:
+
+<br/>
+
+```javascript
+Function Pure(a,b)
+{
+	return a+b;
+}
+```
+
+```javascript
+int z;
+function notPure(){
+	z = z+10;
+}
+```
+
+[Bron van dit voorbeeld](https://www.guru99.com/functional-programming-tutorial.html)
