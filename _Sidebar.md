@@ -3,8 +3,8 @@
 * [Rubric](Rubric)
 
 # 🔍 Research
-* [Functional Programming]
 * [Fetch]
+* [Functional Programming]
 
 # 📉 Data verzamelen
 ### Enquete Data
