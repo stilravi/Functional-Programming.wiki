@@ -4,3 +4,5 @@ De Peer review heb ik gedaan met Jelle Kitzen. We hebben naar elkaars werk gekek
 ![](https://github.com/stilravi/Functional-Programming/blob/main/_wiki/03-2.png)<br/><br/>
 ![](https://github.com/stilravi/Functional-Programming/blob/main/_wiki/03-3.png)<br/><br/>
 ![](https://github.com/stilravi/Functional-Programming/blob/main/_wiki/03-4.png)<br/><br/>
+
+Deze Issues heb ik uiteindelijk opgepakt en verwerkt.
