@@ -57,6 +57,8 @@ Ik ga niet de gehele functie uitleggen omdat ik dit al op de [Fetch pagina](http
 
 Ik heb namelijk in een apart bestandje genaamd ```api.js``` alle benodigdheden gezet van de Endpoint van de API. Dit ziet er als volgt uit: 
 
+<br/>
+
 ```javascript
 const api = {
     apiUrl: 'https://api.punkapi.com/v2',
@@ -65,10 +67,14 @@ const api = {
 
 export default api
 ```
+<br/>
 
 Hier maken in een ```const``` aan genaamd ```api``` waarin ik de ```apiUrl``` zet en het ```apiTopic```. Vervolgens exporteer ik de const zodat ik deze in de fetch.js kan importeren. Dit exporteren doe ik met:
+
+<br/>
 
 ```javascript
 export default api
 ```
+<br/>
 
