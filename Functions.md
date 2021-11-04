@@ -1,4 +1,4 @@
-Nadat ik de Dataset gekoppeld heb met Fetch ben ik een functie gaan schrijven waarin alle vraagtekens, punten en hoofdletters van de antwoorden worden weggehaald. Ik laat hieronder ook nog even de Fetch code zien zodat er een goed totaal overzicht is te zien. De functie die ik geschreven heeft is onder de Fetch te zien.
+Nadat ik de Dataset gekoppeld heb met Fetch ben ik een functie gaan schrijven waarin alle vraagtekens, punten en hoofdletters van de antwoorden worden weggehaald. Ik laat hieronder ook nog even de Fetch code zien zodat er een goed totaal overzicht is te zien. De functie die ik geschreven heb is onder de Fetch te zien.
 
 <br/>
 
