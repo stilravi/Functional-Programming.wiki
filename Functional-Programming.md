@@ -1,0 +1,1 @@
+Om Functional Programming te snappen heb ik kort onderzoek gedaan naar wat Functional Programming nou precies is en wat het inhoud
