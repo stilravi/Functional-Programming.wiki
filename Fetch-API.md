@@ -26,3 +26,26 @@ Dit is eigenlijk een beetje op dezelfde manier gedaan hoe ik het eerst ook gedaa
     console.log(err)
 })
 ```
+
+<br/>
+
+Nadat wij een Demo hebben gekregen van Joost Faber op welke manieren je een API kan binnenhalen ben ik wel Fetch blijven gebruiken maar heb ik het wel iets complexer en dynamischer gemaakt. Zo ben ik de code gaan opdelen in Modules zodat het niet allemaal in één bestand komt de staan. Dit heb ik dus ook met de Fetch van de API gedaan. Ik ben eerst een JS bestand aangemaakt genaamd ```fetch.js```. Daarin heb ik vervolgens de volgende Fetch code gezet:
+
+<br/>
+```javascript
+import api from './api.js'
+import showResults from './render.js'
+
+function fetchData() {
+    fetch(`${api.apiUrl}/${api.apiTopic}`)
+        .then(response => response.json())
+        .then(data => {
+            showResults(data)
+        })
+        .catch((err) => {
+            console.log(err)
+        })
+}
+
+export default fetchData
+```
