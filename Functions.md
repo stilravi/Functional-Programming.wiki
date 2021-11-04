@@ -63,7 +63,7 @@ function printResults(str) {
 }
 ```
 
-Met de bovenstaande functie maar ik eerst een variabele const genaamd ```ul```. Deze pakt een element uit de HTML met het id ```list```. Vervolgens maak ik een variabele let aan die een <li> element maakt. Daarna geef ik aan dat ```str``` als HTML geplaatst moet worden in het list item. Als laatste geef ik aan met ```ul.appendChild(list);``` dat de ```list``` in de ```ul``` geplaatst moet worden.
+Met de bovenstaande functie maar ik eerst een variabele const genaamd ```ul```. Deze pakt een element uit de HTML met het id ```list```. Vervolgens maak ik een variabele let aan die een "li" element maakt. Daarna geef ik aan dat ```str``` als HTML geplaatst moet worden in het list item. Als laatste geef ik aan met ```ul.appendChild(list);``` dat de ```list``` in de ```ul``` geplaatst moet worden.
 
 Uiteindelijk is dit de gehele code die ik geschreven heb:
 
