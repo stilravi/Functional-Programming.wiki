@@ -65,3 +65,10 @@ const api = {
 
 export default api
 ```
+
+Hier maken in een ```const``` aan genaamd ```api``` waarin ik de ```apiUrl``` zet en het ```apiTopic```. Vervolgens exporteer ik de const zodat ik deze in de fetch.js kan importeren. Dit exporteren doe ik met:
+
+```javascript
+export default api
+```
+
