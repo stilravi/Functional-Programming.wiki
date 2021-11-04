@@ -105,3 +105,12 @@ Uiteindelijk wordt deze Url dus ingevuld bij de Fetch:
 https://api.punkapi.com/v2/beers
 ```
 
+<br/>
+
+Als laatste exporteer ik deze Fetch functie zodat deze uiteindelijk uitgevoerd kan worden in de ```index.js``` pagina.
+
+<br/>
+
+```javascript
+export default fetchData
+```
